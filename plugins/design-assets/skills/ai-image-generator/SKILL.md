@@ -474,7 +474,7 @@ BAD: "Now make the wall blue."
 |----------|-----------|-------------|
 | Google Gemini | [aistudio.google.com](https://aistudio.google.com/apikey) | `GEMINI_API_KEY` |
 | OpenAI | [platform.openai.com](https://platform.openai.com/api-keys) | `OPENAI_API_KEY` |
-| Atlas Cloud | [atlascloud.ai/console/api-keys](https://www.atlascloud.ai/console/api-keys) | `ATLASCLOUD_API_KEY` |
+| Atlas Cloud | [atlascloud.ai/console/api-keys](https://www.atlascloud.ai/console/api-keys?utm_source=github&utm_medium=link&utm_campaign=claude-skills) | `ATLASCLOUD_API_KEY` |
 
 ```bash
 export GEMINI_API_KEY="your-key-here"
